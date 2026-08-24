@@ -1,0 +1,6 @@
+{
+  "name": "Full-Stack Portfolio",
+  "description": "A modern, full-stack personal portfolio website showcasing projects, skills, interactive terminal, live REST API tester, and content management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
